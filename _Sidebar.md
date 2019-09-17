@@ -1,4 +1,4 @@
-[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki#hardware) » [**HARDWARE WALLET**](./)
+[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki#hardware) » [**SKYWALLET**](./)
 
 **FAQ**
 ***
