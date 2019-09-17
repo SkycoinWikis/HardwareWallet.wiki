@@ -6,4 +6,6 @@
 ***
 **Support**
 ***
+**More**
+Wallet Dev Kit
 **Store**
