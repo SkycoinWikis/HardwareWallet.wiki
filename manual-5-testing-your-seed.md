@@ -17,7 +17,7 @@ Hardware Wallet window, Before Seed backup:
 
 Hardware Wallet window, after Seed backup:
 
-![Confirm Seed](../../HardwareWallet/blob/master/Images/Manual/Testing%20your%20Seed%20-%202.png?raw=true)
+![Confirm Seed](../../HardwareWallet/blob/master/Images/Manual/Testing%20your%20Seed%20-%202.PNG?raw=true)
 
 To check whether a Seed belongs to a particular Skywallet, you have to connect your Skywallet first. 
 
