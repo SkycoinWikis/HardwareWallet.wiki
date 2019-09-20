@@ -14,7 +14,9 @@
 [10. Troubleshooting](./manual-10-troubleshooting)
 ***
 **Support**\
-[Telegram](https://t.me/SkycoinTechSupport)
+[Telegram](https://t.me/SkycoinTechSupport)\
+[Support Page](https://store.skycoin.com/pages/support)\
+[Email Support](support@skycoin.zendesk.com)
 ***
 **More**\
 Wallet Dev Kit
