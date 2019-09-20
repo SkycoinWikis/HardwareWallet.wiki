@@ -69,7 +69,7 @@ To create a PIN for your Skywallet for the first time, click on the button - **C
 
 Once you click on the button "Create PIN code" the following window will appear on the Desktop Wallet:
 
-![Keypad to enter the PIN code](/Personalization%20-%202.PNG)
+![Keypad to enter the PIN code](../../HardwareWallet/blob/master/Images/Manual/Personalization%20-%202.PNG?raw=true)
 
 <it is mentioned in the wiki page that the hash symbol which is currently used to mask the numbers in the keypad will be changed to dot if so then the latest version screenshot will be needed>
 
@@ -108,7 +108,7 @@ Upon clicking the "Change PIN Code" button, the Hardware Wallet window will show
 
 <Picture of the Hardware wallet showing the number matrix>
   
-![Keypad to enter the PIN code](/Personalization%20-%202.PNG)
+![Keypad to enter the PIN code](../../HardwareWallet/blob/master/Images/Manual/Personalization%20-%202.PNG?raw=true)
 
 You can enter the PIN code by utilizing the number matrix displayed by the Skywallet in the same way you used it for creating the PIN code.
 
