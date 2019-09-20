@@ -66,7 +66,7 @@ If you get a "Need Seed!" message on your first use, it means that your Skywalle
 
 For further assistance, **Please contact the support team immediately.**
 
-You can use the following link to contact support: **[Support Page](store.skycoin.com/pages/support)**
+You can use the following link to contact support: **[Support Page](https://store.skycoin.com/pages/support)**
 
 Alternatively, you can detail your concerns and send an email to **support@skycoin.zendesk.com**
 
@@ -84,7 +84,7 @@ Do **not** use a Skywallet displaying that warning as the software version on yo
   
 **Please note that if you get an Unofficial Firmware Detected message on your Skywallet then immediately disconnect the device and contact the Skycoin support.**
 
-You can use the following link to the **[Support page](store.skycoin.com/pages/support)**.
+You can use the following link to the **[Support page](https://store.skycoin.com/pages/support)**.
 
 Alternatively, you can detail your concerns and send an email to **support@skycoin.zendesk.com**
 
