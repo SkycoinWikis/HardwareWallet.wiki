@@ -1,6 +1,5 @@
 [**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki#hardware) » [**SKYWALLET**](./)
 
-**FAQ**
 ***
 **Manual**\
  [1. Checking the genuineness](./manual-1-checking-the-genuineness)\
