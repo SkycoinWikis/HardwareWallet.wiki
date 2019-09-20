@@ -32,4 +32,4 @@ The Hardware Wallet of the Skycoin Project is able to hold your private keys for
 
 ## Store
 
-store.skycoin.com
+[store.skycoin.com](https://store.skycoin.com)
