@@ -28,7 +28,9 @@ The Hardware Wallet of the Skycoin Project is able to hold your private keys for
 
 ## Support
 
-[Telegram](https://t.me/SkycoinTechSupport)
+[Telegram](https://t.me/SkycoinTechSupport)\
+[Support Page](https://store.skycoin.com/pages/support)\
+[Email Support](mailto:support@skycoin.zendesk.com)
 
 ## Store
 
