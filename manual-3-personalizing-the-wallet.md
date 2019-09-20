@@ -17,7 +17,8 @@ Once the Desktop Wallet is opened, click on the **Hardware Wallet** button in th
 
 Once you click on the "Hardware Wallet" button, the following window will appear:
 
-![Hardware Wallet Window](../../HardwareWallet/Images/Manual/blob/master/headers/Personalization%20-%201.PNG?raw=true)
+![Hardware Wallet Window](../../HardwareWallet/blob/master/Images/Manual/Personalization%20-%201.PNG?raw=true)
+
 
 When you use the Skywallet for the first time, you will find two warnings associated with **Creating a Backup** and **Setting a Pin**, displayed in the Desktop Wallet window.
 
