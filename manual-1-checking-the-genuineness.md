@@ -13,7 +13,9 @@ Tampering or damage can be anything from a small tear on the package to a packag
 
 ### An Untampered Shipment:
 
-<A Picture of an untampered shipment before opening>
+![Untampered_Shipment_Font](../../HardwareWallet/blob/master/Images/Manual/Skywallet-Untampered-Edit-Back-Side.jpg?raw=true)
+
+![Untampered_Shipment_Back](../../HardwareWallet/blob/master/Images/Manual/Skywallet-Untampered-Edit-Front-Side.jpg?raw=true)
 
 Please ensure that the holographic sticker with the Skycoin logo on the Skywallet box is not broken.
 <A Picture of the unbroken holographic seal on the box>
