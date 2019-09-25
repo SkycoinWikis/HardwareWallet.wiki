@@ -45,7 +45,7 @@ If the Skywallet is a genuine one and is being used for the first time, then the
 
 Along with the Skycoin Logo.
 
-![Welcome_Message](../../HardwareWallet/blob/master/Images/Manual/Skywallet%20Screen%20Mockup%20Edit_Skywallet%20Black_03?raw=true)
+![Welcome_Message](../../HardwareWallet/blob/master/Images/Manual/Skywallet%20Screen%20Mockup%20Edit_Skywallet%20Black_03.png?raw=true)
 
 A Skywallet that is being used for the first time will not have a firmware installed.
 
