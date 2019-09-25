@@ -20,5 +20,8 @@
 ***
 **More**\
 Wallet Dev Kit
+[Mobile Wallet](../../Skycoin/wiki/wallets-mobile)\
+Web Wallet\
+[Desktop Wallet](../../Skycoin/wiki/wallets-desktop)\
 ***
 [**Store**](https://store.skycoin.com)
