@@ -71,7 +71,7 @@ For further assistance, **Please contact the support team immediately.**
 
 You can use the following link to contact support: **[Support Page](https://store.skycoin.com/pages/support)**
 
-Alternatively, you can detail your concerns and send an email to **support@skycoin.zendesk.com**
+Alternatively, you can detail your concerns and send an email to **support@skycoin.com**
 
 ### Scenario 3:
 
@@ -89,5 +89,5 @@ Do **not** use a Skywallet displaying that warning as the software version on yo
 
 You can use the following link to the **[Support page](https://store.skycoin.com/pages/support)**.
 
-Alternatively, you can detail your concerns and send an email to **support@skycoin.zendesk.com**
+Alternatively, you can detail your concerns and send an email to **support@skycoin.com**
 
