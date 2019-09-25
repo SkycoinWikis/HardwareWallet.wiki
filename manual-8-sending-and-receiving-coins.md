@@ -36,7 +36,7 @@ Once you have clicked on the "Press to Show" button, the address of the Skywalle
 <Screenshot and image of the same address being displayed>
 
 **NOTE - Please check whether both these addresses are the same. If they are not the same, then cancel the operation and stop using the Skywallet. Immediately contact Support by visiting this link - [store.skycoin.com/pages/support](https://store.skycoin.com/pages/support).  
-Alternatively, you can also send an email detailing the issue to **support@skycoin.zendesk.com**.  
+Alternatively, you can also send an email detailing the issue to **support@skycoin.com**.  
 It is imperative you do this as showing different addresses means your SkyWallet might have been compromised and using the same would lead you to the loss of your coins.**
 
 **Step 5** - After confirming both the addresses are the same. You can use this address to receive coins to your Skywallet. 
@@ -85,7 +85,7 @@ To send coins from your Skywallet using the Simple Send option, you only need th
 
  **NOTE - Please make sure that the receiving Wallet address entered by you and the one displayed by the Skywallet in the confirmation message is the same.  
  If it is not the same, abort the whole process and stop using the Skywallet and immediately contact Support by visiting this link - [store.skycoin.com/pages/support](https://store.skycoin.com/pages/support).  
-Alternatively, you can also send an email detailing the issue to **support@skycoin.zendesk.com**.  
+Alternatively, you can also send an email detailing the issue to **support@skycoin.com**.  
  It is imperative you do this as showing different addresses means your SkyWallet might have been compromised and using the same would lead you to the loss of your coins.**
 
 **Step 10** - After you verify both the address you have entered in the Desktop Wallet and the one displayed by the Skywallet in its confirmation message is the same, you can confirm the operation on your Skywallet to send the coins. 
@@ -145,5 +145,5 @@ Follow the steps below to send coins using the "Advanced Send" option.
 
  **NOTE - Please make sure that the receiving Wallet addresses entered by you and those displayed by the Skywallet in the confirmation message are the same.  
 If they are not the same, abort the whole process and stop using the Skywallet and immediately contact Support by visiting this link - [store.skycoin.com/pages/support](store.skycoin.com/pages/support).  
-Alternatively, you can also send an email detailing the issue to support@skycoin.zendesk.com.  
+Alternatively, you can also send an email detailing the issue to support@skycoin.com.  
 It is imperative you do this as showing different addresses means your SkyWallet might have been compromised and using the same would lead you to the loss of your coins.**
