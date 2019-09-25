@@ -7,7 +7,7 @@ Here are some of the most common issues you might encounter when using a Skywall
 
 If you do not find a resolution for your issue, make sure you contact the support team via - **[store.skycoin.com/pages/support](store.skycoin.com/pages/support)**.
 
-You can also send an email at **support@skycoin.zendesk.com**.
+You can also send an email at **support@skycoin.com**.
 
 ## 1. Lost/Stolen Skywallet
 
