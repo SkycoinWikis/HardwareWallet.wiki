@@ -18,7 +18,8 @@ Tampering or damage can be anything from a small tear on the package to a packag
 ![Untampered_Shipment_Back](../../HardwareWallet/blob/master/Images/Manual/Skywallet-Untampered-Edit-Front-Side.jpg?raw=true)
 
 Please ensure that the holographic sticker with the Skycoin logo on the Skywallet box is not broken.
-<A Picture of the unbroken holographic seal on the box>
+
+![Holographic_Sticker](../../HardwareWallet/blob/master/Images/Manual/Skywallet-Untampered-Edit-Sticker.jpg?raw=true)
 
 ## Checking the Firmware
 
@@ -44,7 +45,7 @@ If the Skywallet is a genuine one and is being used for the first time, then the
 
 Along with the Skycoin Logo.
 
-<A photo of the Hardware Wallet displaying the welcome message>
+![Welcome_Message](../../HardwareWallet/blob/master/Images/Manual/Skywallet%20Screen%20Mockup%20Edit_Skywallet%20Black_03?raw=true)
 
 A Skywallet that is being used for the first time will not have a firmware installed.
 
@@ -56,15 +57,15 @@ Any message apart from this welcome message implies that your Skywallet has been
 
 A previously used Skywallet may have a firmware initialized, and if it has, then it might mean that it has been manipulated. Such a Skywallet will display the following message on its display screen:
 
-**Need Seed!**
+**Needs Seed!**
 
 Along with the Skycoin Logo.
 
-<A picture of the Hardware Wallet which displays the message NEED SEED>
+![Needs_Seed](../../HardwareWallet/blob/master/Images/Manual/Skywallet%20Screen%20Mockup%20Edit_Skywallet%20Black_04.png?raw=true)
 
-If you get a "Need Seed!" message on your first use, it means that your Skywallet is not a new one and has a firmware already initialized.
+If you get a "Needs Seed!" message on your first use, it means that your Skywallet is not a new one and has a firmware already initialized.
 
-**Note - If you do get a Need Seed! message on your first use of the Skywallet, refrain from using the device.**
+**Note - If you do get a Needs Seed! message on your first use of the Skywallet, refrain from using the device.**
 
 For further assistance, **Please contact the support team immediately.**
 
