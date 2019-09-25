@@ -19,9 +19,9 @@
 [Email Support](mailto:support@skycoin.zendesk.com)
 ***
 **More**\
-Wallet Dev Kit
+Wallet Dev Kit\
 [Mobile Wallet](../../Skycoin/wiki/wallets-mobile)\
 Web Wallet\
-[Desktop Wallet](../../Skycoin/wiki/wallets-desktop)\
+[Desktop Wallet](../../Skycoin/wiki/wallets-desktop)
 ***
 [**Store**](https://store.skycoin.com)
