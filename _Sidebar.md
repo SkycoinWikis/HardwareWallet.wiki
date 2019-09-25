@@ -16,7 +16,7 @@
 **Support**\
 [Telegram](https://t.me/SkycoinTechSupport)\
 [Support Page](https://store.skycoin.com/pages/support)\
-[Email Support](mailto:support@skycoin.zendesk.com)
+[Email Support](mailto:support@skycoin.com)
 ***
 **More**\
 Wallet Dev Kit\
