@@ -7,12 +7,6 @@ The Hardware Wallet of the Skycoin Project is able to hold your private keys for
 
 [Youtube: "Skywallet - Coming to a Sky-store near you!"](https://www.youtube.com/watch?v=f_I6N4TUzCo)
 
-### Table of Contents
-
-* [Manual](#manual)
-* [Support](#support)
-* [Store](#store)
-
 ## Manual
 
  [1. Checking the genuineness](./manual-1-checking-the-genuineness)\
