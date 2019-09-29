@@ -69,7 +69,7 @@ Upon pressing the “Using a hardware wallet?” button, the display screen on y
 
 ![Welcome_Msg](../../HardwareWallet/blob/master/Images/Manual/Skywallet%20Screen%20Mockup%20Edit_Skywallet%20Black_03.png?raw=true)
 
-To configure your Skywallet for the first time, you have to install the firmware for the Skywallet, as explained in [step #4](#Step_4).
+To configure your Skywallet for the first time, you have to install the firmware for the Skywallet, as explained in [step #5](#Step-5-installing-the-firmware).
 
 ### Step 4.2: Previously Configured Desktop Wallet
 
@@ -91,7 +91,7 @@ Once the welcome message is displayed on the Skywallet screen, you can proceed t
 
 To indicate the beginning of the firmware installation, the Desktop Wallet will show the following window:
 
-<Screenshot of the Desktop Wallet showing the message about the installation of the firmware>
+![Firmware_Installation](../../HardwareWallet/blob/master/Images/Manual/Initialization_firmware_installation.png?raw=true)
 
 You can click on continue to start installing the firmware for your Skywallet.
 
@@ -107,7 +107,7 @@ Once the firmware installation is complete, the “NEEDS SEED!” message is dis
 
 Simultaneously, the following window will be displayed by the Desktop Wallet.
 
-![HW_Detection](../../HardwareWallet/blob/master/Images/Manual/Personalization%20-%201.PNG?raw=true)
+![HW_Detection](../../HardwareWallet/blob/master/Images/Manual/Initialization_unconfigured_wallet.png?raw=true)
 
 In this window, you can select two options :
 
@@ -123,11 +123,11 @@ If you are using a Skywallet for the **first** time, then you can proceed with t
 
 Once the configuration is complete, the following window will be displayed.
 
-<Screenshot of the configuration process completion>
+![Configured_Wallet](../../HardwareWallet/blob/master/Images/Manual/Initialization_Configured_Wallet.png?raw=true)
 
 You can use this window to change the name of your Skywallet. After which you can click on the “Close” button to close the window.
 
-<Screenshot of a changed Skywallet name>
+![Changed_Wallet_Name](../../HardwareWallet/blob/master/Images/Manual/Initialization_Changed_Wallet_Name.PNG?raw=true)
 
 ### Step 6.2: Restore backup
 
