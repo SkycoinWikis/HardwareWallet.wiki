@@ -26,7 +26,7 @@ Here you find a list of all the coins supported by the wallet:
 
 |Name|Symbol|Info|
 |:--|:--|:--|
-|Skycoin|SKY|[Skycoin.com](https://www.skycoin.com)|
+|Skycoin|SKY|you are literally on the info wiki of Skycoin ;-)|
 
 ## Support
 
