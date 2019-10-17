@@ -20,6 +20,14 @@ The Hardware Wallet of the Skycoin Project is able to hold your private keys for
  [9. Miscellaneous Operations](./manual-9-miscellaneous-operations)\
 [10. Troubleshooting](./manual-10-troubleshooting)
 
+## Supported Coins
+
+Here you find a list of all the coins supported by the wallet:
+
+|Name|Symbol|Info|
+|:--|:--|:--|
+|Skycoin|SKY|[Skycoin.com](https://www.skycoin.com)|
+
 ## Support
 
 [Telegram](https://t.me/SkycoinTechSupport)\
