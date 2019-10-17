@@ -19,7 +19,7 @@
 [Email Support](mailto:support@skycoin.com)
 ***
 **More**\
-Wallet Dev Kit\
+[Skywallet Hardware Dev Kit](../../HardwareWalletDevKit/wiki)\
 [Mobile Wallet](../../Skycoin/wiki/wallets-mobile)\
 Web Wallet\
 [Desktop Wallet](../../Skycoin/wiki/wallets-desktop)
