@@ -13,6 +13,8 @@
 &nbsp;&nbsp;[9. Miscellaneous Operations](./manual-9-miscellaneous-operations)\
 [10. Troubleshooting](./manual-10-troubleshooting)
 ***
+[**Supported Coins**](#supported-coins)
+***
 **Support**\
 [Telegram](https://t.me/SkycoinTechSupport)\
 [Support Page](https://store.skycoin.com/pages/support)\
