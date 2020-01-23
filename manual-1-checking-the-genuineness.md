@@ -1,5 +1,5 @@
 ![Skywallet](../../Images/blob/master/headers/skywallet.png?raw=true)
-[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki#hardware) » [**SKYWALLET**](./) » **CHECKING THE GENUINENESS**
+[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » [**SKYWALLET**](./) » **CHECKING THE GENUINENESS**
 
 # Checking the Genuineness of your Skywallet
 
@@ -91,3 +91,17 @@ You can use the following link to the **[Support page](https://store.skycoin.com
 
 Alternatively, you can detail your concerns and send an email to **support@skycoin.com**
 
+|[*1*][1]|[2][2]|[3][3]|[4][4]|[5][5]|[6][6]|[7][7]|[8][8]|[9][9]|[10][10]|[>][11]|
+|--|--|--|--|--|--|--|--|--|--|--|
+
+[1]: (./manual-1-checking-the-genuineness)
+[2]: (./manual-2-initializing-the-wallet)
+[3]: (./manual-3-personalizing-the-wallet)
+[4]: (./manual-4-firmware-update)
+[5]: (./manual-5-testing-your-seed)
+[6]: (./manual-6-restoring-backup)
+[7]: (./manual-7-optimizing-the-security)
+[8]: (./manual-8-sending-and-receiving-coins)
+[9]: (./manual-9-miscellaneous-operations)
+[10]: (./manual-10-troubleshooting)
+[11]: (./manual-2-initializing-the-wallet)
