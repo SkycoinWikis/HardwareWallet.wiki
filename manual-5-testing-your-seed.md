@@ -1,5 +1,5 @@
 ![Skywallet](../../Images/blob/master/headers/skywallet.png?raw=true)
-[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki#hardware) » [**SKYWALLET**](./) » **TESTING YOUR SEED**
+[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » [**SKYWALLET**](./) » **TESTING YOUR SEED**
 
 # Testing Your Seed
 
@@ -36,3 +36,20 @@ Along with asking you to enter the words of the Seed at a particular position, *
 **Both the random words and the random sequence are a security measure to ensure that a potential attacker who might have access to your computer does get neither the full Seed nor the right sequence.**
 
 Once this process is complete, the Desktop Wallet will confirm whether the Seed you have entered is the correct Seed for the connected Skywallet.
+
+
+|[<][12]|[1][1]|[2][2]|[3][3]|[4][4]|[*5*][5]|[6][6]|[7][7]|[8][8]|[9][9]|[10][10]|[>][11]|
+|--|--|--|--|--|--|--|--|--|--|--|--|
+
+[1]: ./manual-1-checking-the-genuineness
+[2]: ./manual-2-initializing-the-wallet
+[3]: ./manual-3-personalizing-the-wallet
+[4]: ./manual-4-firmware-update
+[5]: ./manual-5-testing-your-seed
+[6]: ./manual-6-restoring-backup
+[7]: ./manual-7-optimizing-the-security
+[8]: ./manual-8-sending-and-receiving-coins
+[9]: ./manual-9-miscellaneous-operations
+[10]: ./manual-10-troubleshooting
+[11]: ./manual-6-restoring-backup
+[12]: ./manual-4-firmware-update
