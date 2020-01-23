@@ -1,4 +1,4 @@
-[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki#hardware) » [**SKYWALLET**](./)
+[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » [**SKYWALLET**](./)
 ***
 [**Github-Repository**](https://github.com/SkycoinProject/hardware-wallet)
 ***
