@@ -25,7 +25,7 @@ The Hardware Wallet of the Skycoin Project is able to hold your private keys for
 Here you find a list of all the coins supported by the wallet:
 
 <details>
-<summary>To the list</summary>
+<summary>Open list</summary>
 
 |Name|Symbol|Info|
 |:--|:--|:--|
