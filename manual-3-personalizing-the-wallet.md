@@ -1,5 +1,5 @@
 ![Skywallet](../../Images/blob/master/headers/skywallet.png?raw=true)
-[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki#hardware) » [**SKYWALLET**](./) » **PERSONALIZING THE WALLET**
+[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » [**SKYWALLET**](./) » **PERSONALIZING THE WALLET**
 
 # Personalizing your Skywallet
 
@@ -134,3 +134,19 @@ While confirming, note that there is an option to remove your Skywallet from the
 After confirming the warning message to wipe the device, **all the data in your Skywallet will be erased except for the firmware updates.** The firmware updates of your Skywallet cannot be deleted and will remain the same as before even after the deletion process.
 
 You can also restore all your coins by using the Seed of a previously configured Skywallet, details on how to restore your Skywallet are available on this section [Restore Backup](./manual-6-restoring-backup).
+
+|[<][12]|[1][1]|[2][2]|[*3*][3]|[4][4]|[5][5]|[6][6]|[7][7]|[8][8]|[9][9]|[10][10]|[>][11]|
+|--|--|--|--|--|--|--|--|--|--|--|--|
+
+[1]: ./manual-1-checking-the-genuineness
+[2]: ./manual-2-initializing-the-wallet
+[3]: ./manual-3-personalizing-the-wallet
+[4]: ./manual-4-firmware-update
+[5]: ./manual-5-testing-your-seed
+[6]: ./manual-6-restoring-backup
+[7]: ./manual-7-optimizing-the-security
+[8]: ./manual-8-sending-and-receiving-coins
+[9]: ./manual-9-miscellaneous-operations
+[10]: ./manual-10-troubleshooting
+[11]: ./manual-4-firmware-update
+[12]: ./manual-2-initializing-the-wallet
