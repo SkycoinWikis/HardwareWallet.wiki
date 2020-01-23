@@ -1,5 +1,5 @@
 ![Skywallet](../../Images/blob/master/headers/skywallet.png?raw=true)
-[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki#hardware) » [**SKYWALLET**](./) » **INITIALIZING THE WALLET**
+[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » [**SKYWALLET**](./) » **INITIALIZING THE WALLET**
 
 # Initializing your Skywallet
 
