@@ -94,8 +94,8 @@ Alternatively, you can detail your concerns and send an email to **support@skyco
 |[*1*][1]|[2][2]|[3][3]|[4][4]|[5][5]|[6][6]|[7][7]|[8][8]|[9][9]|[10][10]|[>][11]|
 |--|--|--|--|--|--|--|--|--|--|--|
 
-[1]: (./manual-1-checking-the-genuineness)
-[2]: (./manual-2-initializing-the-wallet)
+[1]: ././manual-1-checking-the-genuineness
+[2]: ./manual-2-initializing-the-wallet
 [3]: (./manual-3-personalizing-the-wallet)
 [4]: (./manual-4-firmware-update)
 [5]: (./manual-5-testing-your-seed)
