@@ -1,5 +1,5 @@
 ![Skywallet](../../Images/blob/master/headers/skywallet.png?raw=true)
-[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki#hardware) » [**SKYWALLET**](./) » **MISCELLANEOUS OPERATIONS**
+[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » [**SKYWALLET**](./) » **MISCELLANEOUS OPERATIONS**
 
 # Miscellaneous Operations on Your Skywallet
 
@@ -70,3 +70,18 @@ To check the current firmware version of your Skywallet, you can follow these st
 
 ![Firmware Version](../../HardwareWallet/blob/master/Images/Manual/Misc%20-%201.PNG?raw=true)
 
+|[<][12]|[1][1]|[2][2]|[3][3]|[4][4]|[5][5]|[6][6]|[7][7]|[8][8]|[*9*][9]|[10][10]|[>][11]|
+|--|--|--|--|--|--|--|--|--|--|--|--|
+
+[1]: ./manual-1-checking-the-genuineness
+[2]: ./manual-2-initializing-the-wallet
+[3]: ./manual-3-personalizing-the-wallet
+[4]: ./manual-4-firmware-update
+[5]: ./manual-5-testing-your-seed
+[6]: ./manual-6-restoring-backup
+[7]: ./manual-7-optimizing-the-security
+[8]: ./manual-8-sending-and-receiving-coins
+[9]: ./manual-9-miscellaneous-operations
+[10]: ./manual-10-troubleshooting
+[11]: ./manual-10-troubleshooting
+[12]: ./manual-8-sending-and-receiving-coins
