@@ -29,7 +29,7 @@ Here you find a list of all the coins supported by the wallet:
 
 |Name|Symbol|Info|
 |:--|:--|:--|
-|Skycoin|SKY|also SCH Supported|
+|Skycoin|SKY|also SCH|
 |Bitcoin|BTC|<-- soon|
 |Ethereum|ETH|<-- soon|
 |ETH-Tokens|ERC-20|<-- soon|
