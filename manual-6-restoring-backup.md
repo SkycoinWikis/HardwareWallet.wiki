@@ -1,5 +1,5 @@
 ![Skywallet](../../Images/blob/master/headers/skywallet.png?raw=true)
-[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki#hardware) » [**SKYWALLET**](./) » **RESTORING BACKUP**
+[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » [**SKYWALLET**](./) » **RESTORING BACKUP**
 
 # Restoring Backup with an Existing Seed
 
@@ -66,3 +66,19 @@ If you have successfully entered both the random words and the words in your See
 You can also rename your Skywallet using this window.
 
 However, if you fail to enter either the random words correctly, or incorrectly enter the words of your Seed, the process will fail, and you will have to restart the procedure from the beginning.
+
+|[<][12]|[1][1]|[2][2]|[3][3]|[4][4]|[5][5]|[*6*][6]|[7][7]|[8][8]|[9][9]|[10][10]|[>][11]|
+|--|--|--|--|--|--|--|--|--|--|--|--|
+
+[1]: ./manual-1-checking-the-genuineness
+[2]: ./manual-2-initializing-the-wallet
+[3]: ./manual-3-personalizing-the-wallet
+[4]: ./manual-4-firmware-update
+[5]: ./manual-5-testing-your-seed
+[6]: ./manual-6-restoring-backup
+[7]: ./manual-7-optimizing-the-security
+[8]: ./manual-8-sending-and-receiving-coins
+[9]: ./manual-9-miscellaneous-operations
+[10]: ./manual-10-troubleshooting
+[11]: ./manual-7-optimizing-the-security
+[12]: ./manual-5-testing-your-seed
