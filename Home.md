@@ -1,5 +1,5 @@
 ![Skywallet](../../Images/blob/master/headers/skywallet.png?raw=true)
-[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki#hardware) » **SKYWALLET**
+[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » **SKYWALLET**
 
 # Welcome to the Skywallet wiki!
 
@@ -29,7 +29,10 @@ Here you find a list of all the coins supported by the wallet:
 
 |Name|Symbol|Info|
 |:--|:--|:--|
-|Skycoin|SKY|you are literally on the info wiki of Skycoin ;-)|
+|Skycoin|SKY|also SCH Supported|
+|Bitcoin|BTC|<-- soon|
+|Ethereum|ETH|<-- soon|
+|ETH-Tokens|ERC-20|<-- soon|
 
 </details>
 
