@@ -138,3 +138,19 @@ The restoration process is explained in detail in this section - [Restore Config
 If the Skywallet is **not** connected or not detected by your computer, then the following error message will be displayed:
 
 ![Error_Msg](../../HardwareWallet/blob/master/Images/Manual/Initialization_Last.png?raw=true)
+
+|[<][12]|[1][1]|[*2*][2]|[3][3]|[4][4]|[5][5]|[6][6]|[7][7]|[8][8]|[9][9]|[10][10]|[>][11]|
+|--|--|--|--|--|--|--|--|--|--|--|--|
+
+[1]: ./manual-1-checking-the-genuineness
+[2]: ./manual-2-initializing-the-wallet
+[3]: ./manual-3-personalizing-the-wallet
+[4]: ./manual-4-firmware-update
+[5]: ./manual-5-testing-your-seed
+[6]: ./manual-6-restoring-backup
+[7]: ./manual-7-optimizing-the-security
+[8]: ./manual-8-sending-and-receiving-coins
+[9]: ./manual-9-miscellaneous-operations
+[10]: ./manual-10-troubleshooting
+[11]: ./manual-3-personalizing-the-wallet
+[12]: ./manual-1-checking-the-genuineness
