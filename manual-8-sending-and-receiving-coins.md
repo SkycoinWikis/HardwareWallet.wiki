@@ -1,5 +1,5 @@
 ![Skywallet](../../Images/blob/master/headers/skywallet.png?raw=true)
-[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki#hardware) » [**SKYWALLET**](./) » **SENDING AND RECEIVING COINS**
+[**HOME**](../../SkycoinProject/wiki) » [**HARDWARE**](../../SkycoinProject/wiki/hardware) » [**SKYWALLET**](./) » **SENDING AND RECEIVING COINS**
 
 # Sending and Receiving Coins using your Skywallet
 
@@ -147,3 +147,19 @@ Follow the steps below to send coins using the "Advanced Send" option.
 If they are not the same, abort the whole process and stop using the Skywallet and immediately contact Support by visiting this link - [store.skycoin.com/pages/support](store.skycoin.com/pages/support).  
 Alternatively, you can also send an email detailing the issue to support@skycoin.com.  
 It is imperative you do this as showing different addresses means your SkyWallet might have been compromised and using the same would lead you to the loss of your coins.**
+
+|[<][12]|[1][1]|[2][2]|[3][3]|[4][4]|[5][5]|[6][6]|[7][7]|[*8*][8]|[9][9]|[10][10]|[>][11]|
+|--|--|--|--|--|--|--|--|--|--|--|--|
+
+[1]: ./manual-1-checking-the-genuineness
+[2]: ./manual-2-initializing-the-wallet
+[3]: ./manual-3-personalizing-the-wallet
+[4]: ./manual-4-firmware-update
+[5]: ./manual-5-testing-your-seed
+[6]: ./manual-6-restoring-backup
+[7]: ./manual-7-optimizing-the-security
+[8]: ./manual-8-sending-and-receiving-coins
+[9]: ./manual-9-miscellaneous-operations
+[10]: ./manual-10-troubleshooting
+[11]: ./manual-9-miscellaneous-operations
+[12]: ./manual-7-optimizing-the-security
