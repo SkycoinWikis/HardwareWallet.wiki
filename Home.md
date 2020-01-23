@@ -44,4 +44,4 @@ Here you find a list of all the coins supported by the wallet:
 
 ## Store
 
-[store.skycoin.com/products/skywallet](https://store.skycoin.com/products/skywallet)
+[store.skycoin.com](https://store.skycoin.com/products/skywallet)
