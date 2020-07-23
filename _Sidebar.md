@@ -32,6 +32,8 @@ Web Wallet\
 [Desktop Wallet](../../Skycoin/wiki/wallets-desktop)
 ***
 [**Store**](https://store.skycoin.com/products/skywallet)
+***
+![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/SkycoinWikis/HardwareWallet/wiki)
 
 [build-status-branch-develop]: https://travis-ci.com/SkycoinProject/skywire-mainnet.svg?branch=develop
 [build-status-url-develop]: https://travis-ci.com/SkycoinProject/skywire-mainnet
